@@ -1,0 +1,13 @@
+
+
+@for(filme of filmes(); track filme.imdbID) {
+<h1>{{filme?.Title}}</h1>
+<p>
+    <img class="poster"
+         [src]="filme?.Poster" 
+         alt="Poster do filme">
+</p>
+<ul>
+    <li>Ano: {{filme?.Year}}</li>
+</ul>
+}
