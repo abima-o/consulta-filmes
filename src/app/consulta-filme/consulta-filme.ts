@@ -6,20 +6,16 @@ import { Filme } from './filme';
   selector: 'app-consulta-filme',
   imports: [],
   templateUrl: './consulta-filme.html',
-  styleUrl: './consulta-filme.scss',
+  styleUrl: './consulta-filme.css',
 })
 export class ConsultaFilme {
   #filmeService = inject(FilmeService)
-  protected filme = signal<Filme | undefined>(undefined)
+  protected filmes = signal<Filme[]>([])
 
-  constructor() {
-    this.obterFilme('City of God')
-  }
-
-  obterFilme(titulo: string) {
-    this.#filmeService.obterFilme(titulo).subscribe(
+  obterFilmes(titulo: string) {
+    this.#filmeService.obterFilmes(titulo).subscribe(
       res => {
-        this.filme.set(res)
+        this.filmes.set(res.Search)
       }
     )
   }

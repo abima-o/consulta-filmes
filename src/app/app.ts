@@ -1,12 +1,10 @@
-import { Component, signal } from '@angular/core';
-import { ListaFilmes } from "./lista-filmes/lista-filmes";
+import { Component } from '@angular/core';
+import { ConsultaFilme } from './consulta-filme/consulta-filme';
 
 @Component({
   selector: 'app-root',
-  imports: [ ListaFilmes],
+  imports: [ConsultaFilme],
   templateUrl: './app.html',
-  styleUrl: './app.scss'
+  styleUrl: './app.css'
 })
-export class App {
-  protected readonly title = signal('filmes');
-}
+export class App {}

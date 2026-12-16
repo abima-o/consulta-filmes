@@ -6,7 +6,7 @@ import { Filme, ListaFilme } from '../consulta-filme/filme';
   selector: 'app-lista-filmes',
   imports: [],
   templateUrl: './lista-filmes.html',
-  styleUrl: './lista-filmes.scss',
+  styleUrl: './lista-filmes.css',
 })
 export class ListaFilmes {
   protected filmeService = inject(FilmeService)
